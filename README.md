@@ -51,24 +51,18 @@
 
 * **[마그론]** (2026.07 - 2026.08)
     * 직무: AI Agent Developer
-    * 주요 활동: Magron 웹사이트 개발, RAG기반 챗봇 개발
-    * link : <개발중>
-    * 요약설명 : <활동중>
+    * 주요 활동: Magron 웹사이트 개발, Google Adword 기반 홍보 시스템 구축
+    * link : https://github.com/Qwmk-hub/magron-project-frontend
+    * 요약설명 : 회사 웹사이트를 개발하고, 검색엔진을 기반으로 회사가 검색이 잘 되도록 홍보 시스템 구축
 
 ---
-# 🧐 Main Projects
-
----
-# 🧐 Sub Projects
-
 ## 자연어처리
 
 * **[데이콘]** (2026.07)
     * 직무 : Deep Learning Enginner
     * 주요 활동: AI Agent 행동(Action) 의사결정 예측 챌린지
     * Tech : BERT, CodeBERT, DistilBERT
-    * code : <개발중>
-    * 요약설명 : <활동중>
+    * 요약설명 : CodeBERT 기반 사용자가 개발을 하면서, AI에게 다음 의사결정이 무엇일지 예측을 진행함
 
 ## 컴퓨터비전
 
@@ -157,7 +151,7 @@
     * 주요 활동: 학우들에게 창업 장려 및 홍보영상 제공
     * link : https://www.instagram.com/hy_lionstar/
 
-* **[HYAI]** (2026.01 - Present)
+* **[HYAI]** (2026.01 - 2026.12)
     * 직무: 학회장
     * 소속 : 소프트웨어융합대학 
     * 주요 활동: 학회 운영 및 관리
